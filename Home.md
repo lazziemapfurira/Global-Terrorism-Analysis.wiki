@@ -1,3 +1,3 @@
 Welcome to the Global-Terrorism-Analysis wiki!
-## Impact of terrosism in communities
+## Impact of terrorism in communities
 ### INFORMATION COMING SOON!!!
